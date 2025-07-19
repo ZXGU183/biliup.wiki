@@ -14,11 +14,11 @@ _如果你觉得上游主仓库处理拉取请求不及时，那么也可以提�
 
 ## 改动方向
 
-*把`/crates`目录用**子模块**的方式挂载到仓库，跟踪上游[biliup](https://github.com/biliup/biliup)和[biliup-rs](https://github.com/biliup/biliup-rs)仓库进行更新
+* 把`/crates`目录用**子模块**的方式挂载到仓库，跟踪上游[biliup](https://github.com/biliup/biliup)和[biliup-rs](https://github.com/biliup/biliup-rs)仓库进行更新
 
-*持续为Windows提供单文件版本，且不会放弃wheel打包方式的发行包以维护在任何3.9及以上版本的python环境兼容性，_除非有其他更好更巧夺天工的项目能够实现此项目的功能_
+* 持续为Windows提供单文件版本，且不会放弃wheel打包方式的发行包以维护在任何3.9及以上版本的python环境兼容性，_除非有其他更好更巧夺天工的项目能够实现此项目的功能_
 
-*维护各种构建流程，如果你有需要兼容的架构和镜像与系统，请在测试无误后创建拉取请求给我！
+* 维护各种构建流程，如果你有需要兼容的架构和镜像与系统，请在测试无误后创建拉取请求给我！
 
 <img width="256" height="256" alt="rs" src="https://github.com/user-attachments/assets/c2d28acb-7c2c-45d6-a5ba-305f44311bca" />
 
