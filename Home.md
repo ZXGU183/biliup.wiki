@@ -6,7 +6,7 @@
 
 想要讨论本仓库的发展方向，以及任何意见交流，欢迎来到我的矩阵群里提出→[![Chat on Matrix](https://img.shields.io/badge/Matrix-%23biliup--fork%3Amozilla.org-06D7A0?logo=matrix)](https://matrix.to/#/#biliup-fork:mozilla.org)←如果暂时难以实现你需求的修改，本分叉的开发者会帮你整理issue的内容并和你商议合理地创建issue，在官方上游的issue同样会被查收。
 
-我会尽力**及时跟进平台改动**进行修复和更新，根据手头上的环境尽快发版。**最新更新**一般会先同步到本仓库的[develop分支](https://github.com/ZXGU183/biliup/tree/develop)，**必要时会发布[预发行版（Pre-Releases）](https://github.com/ZXGU183/biliup/releases)**
+我会尽力**及时跟进平台改动**进行修复和更新，根据手头上的环境尽快发版。**最新更新**一般会先同步到本仓库的[开发分支](https://github.com/ZXGU183/biliup/branches)，**必要时会发布[预发行版（Pre-Releases）](https://github.com/ZXGU183/biliup/releases)**
 
 在以维持目前主要使用习惯优先的条件下，这个分叉将会合并有益更改和有用的功能，并通过回滚等操作修正不符合主流行为及状态的变更。
 
